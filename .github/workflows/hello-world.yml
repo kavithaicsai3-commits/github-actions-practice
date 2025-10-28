@@ -1,0 +1,12 @@
+name: Hello World Workflow
+
+on:
+  workflow_dispatch:
+  push:
+
+jobs:
+  say_hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a message
+        run: echo "Hello, Kavitha! Your first GitHub Action is running 🎉"
